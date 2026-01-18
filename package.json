@@ -1,0 +1,16 @@
+{
+  "name": "@instago/idem",
+  "version": "1.0.1",
+  "description": "Module idem",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "idem"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}

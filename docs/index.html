@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>idem Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/idem - V8 module</h1>
+      <p class="intro">module/idem - V8 module</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <p>module/idem - V8 module</p>
+<p>Idem is a tiny placeholder module intended to show the structure of a minimal V8 module in this runtime. It provides a single example export that echoes inputs for quick smoke tests and wiring checks.</p>
+<p>Use it as a starting point or a simple probe when validating module loading and call paths. More details about the platform are available at https://instago.ai.</p>
+<h2>Technical reference</h2>
+<p>Exports:</p>
+<ul>
+<li><code>example(args)</code> -&gt; <code>{ ok, args }</code></li>
+</ul>
+<p>Usage:</p>
+<ul>
+<li><code>const idem = require(&#x27;idem@latest&#x27;);</code></li>
+<li><code>const res = idem.example({ any: &#x27;value&#x27; });</code></li>
+</ul>
+<p>Configuration:</p>
+<ul>
+<li>No required or optional env keys in <code>env.json</code>.</li>
+<li>No <code>configure</code> export.</li>
+</ul>
+<p>Examples:</p>
+<pre class="code"><code>
+const idem = require(&#x27;idem@latest&#x27;);
+
+const res = idem.example({ hello: &#x27;world&#x27; });
+// res =&gt; { ok: true, args: { hello: &#x27;world&#x27; } }
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>
